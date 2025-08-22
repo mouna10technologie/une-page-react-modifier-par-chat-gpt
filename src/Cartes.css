@@ -1,0 +1,18 @@
+.div_cartes {
+  width: 300px;
+  height: 400px;
+  padding: 1rem;
+  margin: 1rem;
+  border-style: outset;
+  background: linear-gradient(to bottom, #1e075af0, #2b6a9e);
+  box-shadow: inset 3px 4px 5px rgba(3, 3, 3, 0.4);
+  text-align: center;
+  transition: box-shadow 0.4s ease, border-style 0.4s ease;
+  border-radius: 15px;
+  color: white;
+}
+
+.div_cartes:hover {
+  box-shadow: inset 3px 4px 5px rgba(11, 183, 230, 0.4);
+  border-style: inset;
+}

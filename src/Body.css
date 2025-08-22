@@ -1,0 +1,27 @@
+.coeur {
+  font-size: 1.5rem;
+}
+
+.image_coeur {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.caligraphie {
+  border: inset 2px solid #ccc;
+  border-radius: 20px;
+  transition: all 0.5s ease-in-out;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.caligraphie:hover {
+  border-style: outset;
+  background-color: rgb(27, 118, 245);
+  box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  color: white;
+}

@@ -1,0 +1,17 @@
+.div_careau {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background-image: url("https://tse2.mm.bing.net/th/id/OIP.cNLGI9J2Fe4mYF89AbYgDAHaEo?w=1080&h=675&rs=1&pid=ImgDetMain&o=7&rm=3");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+.div_careau:hover {
+  background-image: url("https://th.bing.com/th/id/R.ce85fccd5218a9e44a39eb9eb21f28c0?rik=OxaOLsjQyatBCA&pid=ImgRaw&r=0");
+}
